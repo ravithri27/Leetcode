@@ -301,6 +301,7 @@
 | [0224-basic-calculator](https://github.com/ravithri27/Leetcode/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/ravithri27/Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/ravithri27/Leetcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/ravithri27/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/ravithri27/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ravithri27/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/ravithri27/Leetcode/tree/master/0383-ransom-note) |
@@ -551,6 +552,7 @@
 | [0051-n-queens](https://github.com/ravithri27/Leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/ravithri27/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ravithri27/Leetcode/tree/master/0090-subsets-ii) |
+| [0257-binary-tree-paths](https://github.com/ravithri27/Leetcode/tree/master/0257-binary-tree-paths) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/ravithri27/Leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Matrix
 |  |
@@ -902,6 +904,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/ravithri27/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ravithri27/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ravithri27/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/ravithri27/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -914,6 +917,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/ravithri27/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ravithri27/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ravithri27/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/ravithri27/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
@@ -926,6 +930,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/ravithri27/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ravithri27/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ravithri27/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/ravithri27/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Breadth-First Search
 |  |
 | ------- |

@@ -908,6 +908,7 @@
 | [0404-sum-of-left-leaves](https://github.com/ravithri27/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0700-search-in-a-binary-search-tree](https://github.com/ravithri27/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/ravithri27/Leetcode/tree/master/0938-range-sum-of-bst) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/ravithri27/Leetcode/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -923,6 +924,7 @@
 | [0257-binary-tree-paths](https://github.com/ravithri27/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/ravithri27/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0938-range-sum-of-bst](https://github.com/ravithri27/Leetcode/tree/master/0938-range-sum-of-bst) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/ravithri27/Leetcode/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -939,6 +941,7 @@
 | [0404-sum-of-left-leaves](https://github.com/ravithri27/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0700-search-in-a-binary-search-tree](https://github.com/ravithri27/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/ravithri27/Leetcode/tree/master/0938-range-sum-of-bst) |
+| [2331-evaluate-boolean-binary-tree](https://github.com/ravithri27/Leetcode/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |

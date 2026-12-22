@@ -19,12 +19,8 @@ public:
         if(root->val>=low&&root->val<=high){
             sum+=root->val;
         }
-        if(root->left!=nullptr){
-            sum+=rangeSumBST(root->left,low,high);
-        }
-        if(root->right!=nullptr){
-            sum+=rangeSumBST(root->right,low,high);
-        }
+        sum+=rangeSumBST(root->left,low,high);
+        sum+=rangeSumBST(root->right,low,high);
         return sum;
     }
 };

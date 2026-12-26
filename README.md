@@ -238,6 +238,7 @@
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ravithri27/Leetcode/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3638-maximum-balanced-shipments](https://github.com/ravithri27/Leetcode/tree/master/3638-maximum-balanced-shipments) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ravithri27/Leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
+| [3842-toggle-light-bulbs](https://github.com/ravithri27/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ravithri27/Leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ravithri27/Leetcode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [4001-aggregate-two-time-series](https://github.com/ravithri27/Leetcode/tree/master/4001-aggregate-two-time-series) |
@@ -287,6 +288,7 @@
 | [2932-maximum-strong-pair-xor-i](https://github.com/ravithri27/Leetcode/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/ravithri27/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3829-design-ride-sharing-system](https://github.com/ravithri27/Leetcode/tree/master/3829-design-ride-sharing-system) |
+| [3842-toggle-light-bulbs](https://github.com/ravithri27/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -523,6 +525,7 @@
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ravithri27/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/ravithri27/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/ravithri27/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
+| [3842-toggle-light-bulbs](https://github.com/ravithri27/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/ravithri27/Leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Heap (Priority Queue)
 |  |
@@ -610,6 +613,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/ravithri27/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/ravithri27/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/ravithri27/Leetcode/tree/master/3174-clear-digits) |
+| [3842-toggle-light-bulbs](https://github.com/ravithri27/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |

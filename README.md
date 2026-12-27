@@ -68,6 +68,7 @@
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/ravithri27/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3536-maximum-product-of-two-digits](https://github.com/ravithri27/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ravithri27/Leetcode/tree/master/3589-count-prime-gap-balanced-subarrays) |
+| [3894-traffic-signal-color](https://github.com/ravithri27/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ravithri27/Leetcode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/ravithri27/Leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/ravithri27/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
@@ -337,6 +338,7 @@
 | [3174-clear-digits](https://github.com/ravithri27/Leetcode/tree/master/3174-clear-digits) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/ravithri27/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/ravithri27/Leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3894-traffic-signal-color](https://github.com/ravithri27/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/ravithri27/Leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Sliding Window
 |  |
@@ -614,6 +616,7 @@
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/ravithri27/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/ravithri27/Leetcode/tree/master/3174-clear-digits) |
 | [3842-toggle-light-bulbs](https://github.com/ravithri27/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ravithri27/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
